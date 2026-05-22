@@ -1,0 +1,22 @@
+# Rust / Cargo
+*/target
+**/*.rs.bk
+# Cargo.lock  # uncomment if this repo becomes a library
+
+# Vim
+*.swp
+*.swo
+*~
+Session.vim
+.netrwhist
+tags
+
+# Obsidian (per-user/local state — keep shared config tracked)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/.trash/
+
+# OS
+.DS_Store
+Thumbs.db
