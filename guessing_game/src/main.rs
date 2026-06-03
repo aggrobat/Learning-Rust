@@ -5,11 +5,11 @@ fn main() {
 
     println!("Please input your guess.");
 
+    let mut stdin = io::stdin();
+
     let mut guess = String::new();
 
-    io::stdin()
-        .read_line(&mut guess)
-        .expect("Failed to read line");
+    stdin.read_line(&mut guess).expect("Failed to read line");
 
     println!("You guessed: {guess}");
 }
