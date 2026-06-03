@@ -1,0 +1,2 @@
+- Chronik/Verlauf unter [DEVLOG](docs/DEVLOG.md)
+- 
